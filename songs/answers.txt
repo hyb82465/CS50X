@@ -1,0 +1,7 @@
+1.
+    The average energy value of 0.659, queried via sqlite, indicates that this listener's songs are generally more active and probably full of motion. The average Danceability is 0.716, indicating that the songs are very danceable and upbeat. The average pleasantness is 0.484, which is close to neutral, indicating that the songs have a more balanced emotional vibe, with both positive and low moods.
+    I would describe this listener's audio aura as ‘energetic and rhythmic, with a more diverse (neutral to balanced) emotional vibe.’
+
+2.
+    This calculation does not differentiate between playing frequencies, and it is possible that songs played at high frequencies are more reflective of listeners' true preferences.
+    Therefore, I suggest assigning higher weights to songs that are played more often or listened to more recently in order to enhance representativeness.

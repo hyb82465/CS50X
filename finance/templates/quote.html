@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Quote
+{% endblock %}
+
+{% block main %}
+    <form action="/quote" method="post">
+        <div class="mb-3">
+            <input class="form-control mx-auto w-auto" type="text" name="symbol" id="symbol" placeholder="Symbol">
+        </div>
+        <button class="btn btn-primary" type="submit">Quote</button>
+    </form>
+    {% if quote %}
+        <p>A share of {{ quote['name'] }} ({{ quote['symbol'] }}) costs {{ quote['price']|usd }}.</p>
+    {% endif %}
+{% endblock %}

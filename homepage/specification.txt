@@ -1,0 +1,26 @@
+HTML tags
+1. <div>
+2. <nav>
+3. <ul>
+4. <li>
+5. <a>
+6. <section>
+7. <h3>
+8. <p>
+9. <input>
+10. <button>
+11. <img>
+12. <span>
+
+CSS properties
+1. padding-top
+2. background
+3. font-family
+4. font-size
+5. font-weight
+6. padding
+7. margin
+8. text-align
+
+I used JavaScript to create an interactive effect for the page by listening for button clicks with addEventListener. After entering a name and clicking the button, the Welcome title on the screen will display the name entered.
+I used Bootstrap to create a nice navigation bar and image rotation by looking at the bootstrap documentation and adding classes to the content.

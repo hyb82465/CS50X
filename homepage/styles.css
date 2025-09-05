@@ -1,0 +1,27 @@
+body {
+    padding-top: 70px;
+    background: #FCEADE;
+}
+
+.navbar-brand {
+    padding: 5px;
+    font-family: "Times New Roman", Times, Serif;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+h3 {
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+}
+
+section {
+    padding: 20px;
+    margin: 0 auto;
+}
+
+#main-content {
+    text-align: center;
+    font-size: 1.2em;
+}

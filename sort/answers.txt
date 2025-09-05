@@ -1,0 +1,11 @@
+sort1 uses: Bubble Sort
+
+How do you know?:I already know sort2 uses Merge Sort, sort3 uses Selection Sort. So sort1 is bubble sort.
+
+sort2 uses: Merge Sort
+
+How do you know?: I test the random5000, 10000 and 50000, sort2 use the least time than others. Merge sort time is O(nlogn), it is must better than selection sort and bubble sort time O(n^2). So sort2 is Merge Sort.
+
+sort3 uses: Selection Sort
+
+How do you know?: Through test sorted number, sort3 use the most time than others, beacuse Selection least time is Ω(n^2), on sorted numerber, which one use the most of time, which is Selection sort.
